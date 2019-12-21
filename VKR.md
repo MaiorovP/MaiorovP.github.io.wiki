@@ -16,9 +16,9 @@
 * А4 Тестирование
 * А5 Продвижение web-сайта
 ### Блок А0:
-![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/model.png)
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/PicKR/01_A0.jpg)
 <BR>
 
 ### Декомпозиция блока А0:
-![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/decomp-A0.png)
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/PicKR/02_A0.jpg)
 
