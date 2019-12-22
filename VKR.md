@@ -52,3 +52,15 @@
 ### DFD-декомпозиция блока А21:
 ![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/PicKR/08_A21.jpg)
 <BR>
+
+ERD для всех потоков: [Код](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/erdlPotok.txt)
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/erdPotok.png)
+<BR>
+
+ERD для всех ролей: [Код](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/erdRol.txt)
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/erdRol.png)
+<BR>
+
+ERD для всех модулей: [Код](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/erdModul.txt)
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/erdModul.png)
+<BR>
