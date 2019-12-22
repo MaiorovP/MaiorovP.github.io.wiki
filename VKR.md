@@ -19,4 +19,36 @@
 
 ### Декомпозиция блока А0:
 ![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/PicKR/02_A0.jpg)
+<BR>
 
+### Декомпозиция блока А1:
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/PicKR/03_A1.jpg)
+<BR>
+
+### Декомпозиция блока А2:
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/PicKR/07_A2.jpg)
+<BR>
+
+### Декомпозиция блока А3:
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/PicKR/09_A3.jpg)
+<BR>
+
+### Декомпозиция блока А4:
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/PicKR/10_A4.jpg)
+<BR>
+
+### DFD-декомпозиция блока А11:
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/PicKR/04_A11.jpg)
+<BR>
+
+### DFD-декомпозиция блока А12:
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/PicKR/05_A12.jpg)
+<BR>
+
+### DFD-декомпозиция блока А13:
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/PicKR/06_A13.jpg)
+<BR>
+
+### DFD-декомпозиция блока А21:
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/PicKR/08_A21.jpg)
+<BR>
