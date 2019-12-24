@@ -67,6 +67,9 @@ ERD для всех модулей: [Код](https://github.com/MaiorovP/Maiorov
 <BR>
 
 ## Определение числовых показателей для трудозатрат на разработку программных средств
+Сравнение процессов до автоматизации и после:
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/math04.jpg)
+
 Определение числа и сложности функциональных точек для модулей и хранилищ
 ![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/math01.jpg)
 <br>
