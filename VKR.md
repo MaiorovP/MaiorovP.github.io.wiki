@@ -77,4 +77,4 @@ ERD для всех модулей: [Код](https://github.com/MaiorovP/Maiorov
 ![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/math02.jpg)
 <br>
 Расчет трудозатрат на разработку «с нуля» методом COCOMO II.
-![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/2019-12-24%2016_43_05-KursMaiorov.docx%20-%20Word.jpg)
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/math05.jpg)
