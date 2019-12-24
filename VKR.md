@@ -65,3 +65,13 @@ ERD для всех ролей: [Код](https://github.com/MaiorovP/MaiorovP.gi
 ERD для всех модулей: [Код](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/erdModul.txt)
 ![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/erdModul.png)
 <BR>
+
+## Определение числовых показателей для трудозатрат на разработку программных средств
+Определение числа и сложности функциональных точек для модулей и хранилищ
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/math01.jpg)
+<br>
+Расчет сложности разработки методом FPA/IFPUG.
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/math02.jpg)
+<br>
+Расчет трудозатрат на разработку «с нуля» методом COCOMO II.
+![none](https://github.com/MaiorovP/MaiorovP.github.io/blob/master/KR/2019-12-24%2016_43_05-KursMaiorov.docx%20-%20Word.jpg)
